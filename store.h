@@ -1,12 +1,12 @@
 #ifndef STORE_H
 #define STORE_H
 
-#define MAX_ID_LEN    16   /* 1~15 字元 + '\0' */
-#define MAX_NAME_LEN  32   /* 1~31 字元 + '\0' */
+#define MAX_ID_LEN    16
+#define MAX_NAME_LEN  32
 #define MAX_CARTS     10
 #define MAX_PRODUCTS  100
 
-/* 進貨批次節點 (FIFO 佇列，由 head 取貨、tail 新增) */
+/* 進貨批次節點 (先進先出，由 head 取貨、tail 新增) */
 typedef struct Batch {
     int id;
     int qty;
